@@ -1,5 +1,6 @@
 import React, { useState } from "react";
-import "../App.css";
+import "../styles/settings.css";
+import "../styles/global.css";
 
 function Settings() {
   const [profile, setProfile] = useState({

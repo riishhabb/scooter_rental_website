@@ -7,8 +7,10 @@ import Header from "./components/Header";
 // Pages
 import Dashboard from "./pages/Dashboard";
 import Settings from "./pages/Settings";
+import Scooters from "./pages/Scooters";
 
-import "./App.css";
+
+import "./styles/global.css";
 
 function App() {
   const [sidebarOpen, setSidebarOpen] = useState(false);
@@ -30,6 +32,7 @@ function App() {
           <Routes>
             <Route path="/" element={<Dashboard />} />
             <Route path="/settings" element={<Settings />} />
+            <Route path="/scooters" element={<Scooters />} />
           </Routes>
 
         </div>

@@ -1,0 +1,78 @@
+/* ============================
+   GLOBAL BASE STYLES
+   ============================ */
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+/* Body */
+body {
+  background-color: #f5f7fb;
+  color: #111;
+  overflow-x: hidden; /* Prevent horizontal scroll */
+}
+
+/* Scrollbar (optional) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c5c5c5;
+  border-radius: 8px;
+}
+
+/* Global container layout */
+.app-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Main content wrapper */
+.main-wrapper {
+  width: 100%;
+  transition: transform 0.3s ease;
+}
+
+/* Never shift page content on small screens */
+@media (max-width: 800px) {
+  .shifted {
+    transform: translateX(0);
+  }
+}
+
+/* Overlay (for sidebar) */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0,0,0,0.4);
+  z-index: 998;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+}
+
+/* Utility spacing (used everywhere) */
+.panel {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+/* Page header spacing */
+.page-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}

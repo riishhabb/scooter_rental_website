@@ -1,6 +1,7 @@
 import React from "react";
 import { useLocation } from "react-router-dom";
-import "../App.css";
+import "../styles/global.css";
+
 import { FiBell, FiUser } from "react-icons/fi";
 
 function Header({ toggleSidebar }) {

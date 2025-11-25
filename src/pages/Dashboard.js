@@ -1,5 +1,6 @@
 import React from "react";
-import "../App.css";
+import "../styles/dashboard.css";
+import "../styles/global.css";
 
 function StatCard({ color, value, label, icon }) {
   return (

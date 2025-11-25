@@ -10,7 +10,7 @@ import {
   FiActivity
 } from "react-icons/fi";
 
-import "../App.css";
+import "../styles/global.css";
 
 function Sidebar({ isOpen, closeSidebar }) {
   const location = useLocation();
